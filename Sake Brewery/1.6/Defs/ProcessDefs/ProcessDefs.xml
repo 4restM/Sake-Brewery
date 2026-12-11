@@ -1,31 +1,30 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-
-	<PipeSystem.ProcessDef>
-		<defName>VBE_SakeMushToSake</defName>
-		<label>Ferment sake mush into sake</label>
-		<description>Turn 25 sake mush into 25 sake.</description>
-		<spawnOnInteractionCell>true</spawnOnInteractionCell>
-		<autoExtract>false</autoExtract>
-		<priorityInBillList>1</priorityInBillList>
-		<ingredients>
-			<li>
-				<thing>VBE_SakeMush</thing>
-				<countNeeded>25</countNeeded>
-			</li>
-		</ingredients>
-		<ticks>600000</ticks>
-		<results>
-			<li>
-				<thing>VBE_Sake</thing>
-				<count>25</count>
-			</li>
-		</results>
-		<temperatureRuinable>true</temperatureRuinable>
-		<minSafeTemperature>6</minSafeTemperature>
-		<maxSafeTemperature>20</maxSafeTemperature>
-		<rareTicksToDestroy>10</rareTicksToDestroy>
-		<destroyIngredientsOnStart>true</destroyIngredientsOnStart>
-	</PipeSystem.ProcessDef>
-
+    <PipeSystem.ProcessDef>
+        <defName>VBE_SakeMushToSake</defName>
+        <label>Ferment sake mush into sake</label>
+        <description>Turn 25 sake mush into 25 sake through careful fermentation.</description>
+        <spawnOnInteractionCell>true</spawnOnInteractionCell>
+        <autoExtract>false</autoExtract>
+        <priorityInBillList>0</priorityInBillList>
+        <ingredients>
+            <li>
+                <thing>VBE_SakeMush</thing>
+                <countNeeded>25</countNeeded>
+            </li>
+        </ingredients>
+        <ticks>360000</ticks>
+        <results>
+            <li>
+                <thing>VBE_Sake</thing>
+                <count>25</count>
+            </li>
+        </results>
+        <isLightDependingProcess>false</isLightDependingProcess>
+        <temperatureRuinable>true</temperatureRuinable>
+        <minSafeTemperature>6</minSafeTemperature>
+        <maxSafeTemperature>18</maxSafeTemperature>
+        <rareTicksToDestroy>8</rareTicksToDestroy>
+        <destroyIngredientsOnStart>true</destroyIngredientsOnStart>
+    </PipeSystem.ProcessDef>
 </Defs>

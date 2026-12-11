@@ -31,6 +31,10 @@
 			</li>
 			<li Class="CompProperties_Ingredients" />
 		</comps>
+		<ingestible>
+			<foodType>VegetableOrFruit</foodType>
+			<preferability>NeverForNutrition</preferability>
+		</ingestible>
 	</ThingDef>
 
 </Defs>

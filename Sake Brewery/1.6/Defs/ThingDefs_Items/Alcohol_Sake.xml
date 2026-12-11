@@ -23,7 +23,6 @@
 			<Nutrition>0.08</Nutrition>
 		</statBases>
 		<ingestible>
-		<specialThoughtAsIngredient>VBE_SakeAsIngredient</specialThoughtAsIngredient>
 			<foodType>Fluid, Processed, Liquor</foodType>
 			<joyKind>Chemical</joyKind>
 			<joy>0.40</joy>
@@ -52,10 +51,8 @@
 				</li>
 				<li Class="IngestionOutcomeDoer_GiveHediff">
 					<hediffDef>AlcoholTolerance</hediffDef>
-					<toleranceChemical>Alcohol</toleranceChemical>
 					<severity>0.025</severity>
 					<divideByBodySize>true</divideByBodySize>
-					<multiplyByGeneToleranceFactors>true</multiplyByGeneToleranceFactors>
 				</li>
 				
 		<li Class="IngestionOutcomeDoer_OffsetPsyfocus">
